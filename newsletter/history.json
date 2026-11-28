@@ -128,5 +128,18 @@
   "ai": null,
   "kustannus_usd": null,
   "minuutti": "Buffett-indikaattori"
+ },
+ {
+  "viikko_id": "2026-48",
+  "numero": 11,
+  "pvm": "2026-11-28",
+  "kuplalukema": 82.1,
+  "vyohyke": "Kupla-alue",
+  "taso": "serious",
+  "otsikko": "S&P 500 nousi 5,6 % – arvostus äärimmäinen",
+  "kattavuus_pct": 100.0,
+  "ai": null,
+  "kustannus_usd": null,
+  "minuutti": "Osakeriskipreemio"
  }
 ]
