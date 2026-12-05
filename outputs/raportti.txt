@@ -1,30 +1,30 @@
-KUPLAINDIKAATTORI — viikko 48/2026   (data 2026-11-30)
+KUPLAINDIKAATTORI — viikko 49/2026   (data 2026-12-31)
 ================================================================
-KUPLARISKI        82.1 / 100   Kupla-alue  (-0.0 vs. edellinen ajo 2026-11-21)
-                 datan kattavuus 100 %
-  Arvostus                 99.2   (paino 60 %, kattavuus 100 %)
-  Vipu & likviditeetti     56.6   (paino 40 %, kattavuus 100 %)
-  Ääriarvoja               5 / 11 muuttujasta yli 90. persentiilin (45 %)
+KUPLARISKI        82.4 / 100   Kupla-alue  (+0.2 vs. edellinen ajo 2026-11-28)
+                 datan kattavuus 91 %
+  Arvostus                 99.1   (paino 60 %, kattavuus 75 %)
+  Vipu & likviditeetti     57.3   (paino 40 %, kattavuus 100 %)
+  Ääriarvoja               5 / 10 muuttujasta yli 90. persentiilin (50 %)
 
 MUUTTUJAT (persentiili omaa historiaa vasten, 100 = kuplamaisin)
   A1 Shiller CAPE (S&P 500)                            100  ##########
   A4 Buffett-indikaattori (Wilshire 5000 / BKT)         98  #########
   A6 Osakeriskipreemio (1/CAPE − reaalikorko)           99  #########
-  A8 Tobinin Q                                         100  #########
+  A8 Tobinin Q                                         n/a    (viimeisin data 2026-04-30, 8 kk vanha)
   B1 Margin debt / BKT                                  99  #########
   B2 Margin debtin 12 kk kasvu                          89  ########
   B3 Reaalinen M2-kasvu (12 kk)                         39  ###
-  B4 Keskuspankkilikviditeetti, 12 kk muutos (Fed+EKP+BoJ)   13  #
-  B5 Luottomarginaali (Moody's Baa − 10v)               86  ########
+  B4 Keskuspankkilikviditeetti, 12 kk muutos (Fed+EKP+BoJ)   12  #
+  B5 Luottomarginaali (Moody's Baa − 10v)               93  #########
   B6 Reaalinen ohjauskorko                              62  ######
   B7 Yksityisen velan/BKT 3 v muutos                     7  
 
 ANALOGIA (mitä historiallista huippua nykytila muistuttaa)
-  2021-11 Pandemiakupla        37 %   (11 yhteistä muuttujaa)
-  2000-03 Dotcom               21 %   (8 yhteistä muuttujaa)
-  1972-12 Nifty Fifty           0 %   (6 yhteistä muuttujaa)
-  2007-10 Luottokupla           0 %   (9 yhteistä muuttujaa)
-  Samankaltaisinta (2021-11 Pandemiakupla): Luottomarginaali (Moody's Baa − 10v); Margin debtin 12 kk kasvu; Buffett-indikaattori (Wilshire 5000 / BKT)
+  2021-11 Pandemiakupla        34 %   (10 yhteistä muuttujaa)
+  2000-03 Dotcom               17 %   (7 yhteistä muuttujaa)
+  1972-12 Nifty Fifty           0 %   (5 yhteistä muuttujaa)
+  2007-10 Luottokupla           0 %   (8 yhteistä muuttujaa)
+  Samankaltaisinta (2021-11 Pandemiakupla): Margin debtin 12 kk kasvu; Luottomarginaali (Moody's Baa − 10v); Buffett-indikaattori (Wilshire 5000 / BKT)
   Erilaisinta:      Yksityisen velan/BKT 3 v muutos; Reaalinen ohjauskorko; Osakeriskipreemio (1/CAPE − reaalikorko)
 
 52 viikon vaihteluväli: 73–86
